@@ -1,17 +1,26 @@
 # Guía básica de Obsidian
 
-Este repositorio contiene una guía sencilla para comenzar a usar **Obsidian**, la aplicación de notas y gestión de conocimiento personal.  
-El objetivo es ofrecer un punto de partida rápido para quienes desean aprender a organizar sus ideas de forma clara y eficiente.
+Este repositorio contiene una guía práctica y sencilla para comenzar a usar **Obsidian**, la aplicación de notas y gestión de conocimiento personal.  
+El contenido está organizado en capítulos que cubren desde lo más básico (formato y listas) hasta el uso de **plugins avanzados** como *Dataview* o *Full Calendar*.
+
+⚠️ **Nota importante:**  
+Se recomienda seguir los capítulos en orden, ya que algunas funcionalidades dependen de conceptos explicados previamente.  
+Si te saltas pasos, es posible que ciertos ejemplos no funcionen correctamente.
 
 ---
 
 ## 📖 Contenido
 
-- Introducción a Obsidian  
-- Conceptos básicos (notas, enlaces, gráficos)  
-- Organización de la información  
-- Ejemplos prácticos  
-- Consejos y recursos adicionales  
+Algunos de los temas incluidos en la guía son:
+
+- **Formato y estructura básica de notas**  
+- **Enlaces y metadatos**  
+- **Propiedades y organización**  
+- **Notas diarias y calendario**  
+- **Plugins esenciales y de productividad**  
+- **Tablas, canvas y etiquetas**  
+- **Uso de Dataview para consultas avanzadas**  
+- **Atajos y personalización de temas**  
 
 ---
 
@@ -19,4 +28,4 @@ El objetivo es ofrecer un punto de partida rápido para quienes desean aprender 
 
 1. Descarga o clona este repositorio:
    ```bash
-   git clone git@github.com:ItsCurulo/GuiaObsidian.git
+   git clone https://github.com/ItsCurulo/GuiaObsidian.git
