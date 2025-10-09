@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"ef5f34e8f227c663","type":"text","text":"Pruebas","x":-300,"y":220,"width":250,"height":69,"color":"4"},
+		{"id":"8df55fe6f815ee38","type":"file","file":"Guía Obsidian/14.-Instalar un tema.md","x":-20,"y":220,"width":400,"height":400},
+		{"id":"9a4b000146256f15","type":"link","url":"https://www.youtube.com/watch?v=Hg469wSrZhI","x":-300,"y":-200,"width":640,"height":360},
+		{"id":"0020fcd2d0159ce9","type":"text","text":"","x":-95,"y":720,"width":250,"height":60},
+		{"id":"7bf3c78e3f1770ee","type":"text","text":"","x":-95,"y":720,"width":250,"height":60,"color":"1"},
+		{"id":"da828ef8973e6550","type":"text","text":"","x":-345,"y":877,"width":250,"height":60,"color":"2"},
+		{"id":"b73f16ce08214742","type":"text","text":"","x":130,"y":877,"width":250,"height":60,"color":"3"}
+	],
+	"edges":[
+		{"id":"b5e8924a2aafc56c","fromNode":"7bf3c78e3f1770ee","fromSide":"bottom","toNode":"da828ef8973e6550","toSide":"top"},
+		{"id":"cdda267a82486a1e","fromNode":"7bf3c78e3f1770ee","fromSide":"bottom","toNode":"b73f16ce08214742","toSide":"top"}
+	]
+}
