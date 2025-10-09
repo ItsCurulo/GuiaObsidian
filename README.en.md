@@ -30,33 +30,4 @@ Some of the topics included in this guide:
    ```bash
    git clone https://github.com/ItsCurulo/GuiaObsidian.git
    ```
-   *(If you have SSH configured on GitHub, you can use the SSH URL instead).*
-
-2. Open the folder as a *Vault* inside **Obsidian**.
-
-3. Follow the chapters in order to ensure all features and examples work correctly.
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome!  
-If you want to improve this guide or add examples:
-
-- Open an *issue* with your suggestion  
-- Or submit a *pull request*  
-
----
-
-## 📌 Recommended resources
-
-- [Official Obsidian Website](https://obsidian.md/)  
-- [Obsidian Documentation](https://help.obsidian.md/)  
-- [Community Forum](https://forum.obsidian.md/)  
-
----
-
-## 📝 License
-
-This project is distributed under the **MIT License**.  
-You are free to use, modify, and share it.
+  
